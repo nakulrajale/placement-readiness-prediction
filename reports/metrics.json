@@ -1,0 +1,20 @@
+{
+  "selected": "ANN (1 hidden layer)",
+  "models": {
+    "Logistic Regression (baseline)": {
+      "cv_f1_macro": 0.9082,
+      "test_accuracy": 0.914,
+      "test_f1_macro": 0.9145
+    },
+    "ANN (1 hidden layer)": {
+      "cv_f1_macro": 0.903,
+      "test_accuracy": 0.892,
+      "test_f1_macro": 0.8922
+    },
+    "DNN (3 hidden layers)": {
+      "cv_f1_macro": 0.8981,
+      "test_accuracy": 0.911,
+      "test_f1_macro": 0.9118
+    }
+  }
+}

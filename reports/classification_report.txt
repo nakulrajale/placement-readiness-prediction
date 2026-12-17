@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+   Not Ready       0.93      0.94      0.93       350
+Almost Ready       0.85      0.84      0.84       350
+       Ready       0.90      0.90      0.90       300
+
+    accuracy                           0.89      1000
+   macro avg       0.89      0.89      0.89      1000
+weighted avg       0.89      0.89      0.89      1000
